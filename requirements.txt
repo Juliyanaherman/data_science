@@ -1,0 +1,32 @@
+# =============================
+# REQUIREMENTS for CO₂ Dashboard Project
+
+# Framework utama
+streamlit==1.39.0
+
+# Analisis dan manipulasi data
+pandas==2.2.3
+numpy==1.26.4
+
+# Visualisasi data
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Machine Learning
+scikit-learn==1.5.2
+xgboost==2.1.1
+
+# Statistik & Analisis tambahan
+statsmodels==0.14.3
+
+# Dukungan kompatibilitas
+joblib==1.4.2
+python-dateutil==2.9.0
+pytz==2024.2
+
+# Opsional (jika memakai Jupyter notebook untuk eksplorasi)
+jupyter==1.1.1
+notebook==7.2.2
+
+# Penanganan warning & kompatibilitas
+packaging>=24.0
